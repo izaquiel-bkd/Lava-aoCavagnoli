@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lavação Cavagnoli — Lavação & Estética Automotiva</title>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <div class="logo">Lavação<span>Cavagnoli</span></div>
+  <ul class="nav-links">
+    <li><a href="#" onclick="showPage('home'); return false;">Início</a></li>
+    <li><a href="#" onclick="scrollToSection('servicos'); return false;">Serviços</a></li>
+    <li><a href="#" onclick="scrollToSection('contato'); return false;">Contato</a></li>
+  </ul>
+  <button class="nav-cta" onclick="scrollToSection('contato')">Agendar</button>
+</nav>
+
+<!-- ===== HOME PAGE ===== -->
+<div id="page-home" class="page active">
+
+  <section class="hero">
+    <div class="hero-content">
+      <div class="hero-badge">Estética automotiva premium</div>
+      <h1>SEU CARRO <span>MERECE O MELHOR</span></h1>
+      <p class="hero-desc">Lavação profissional com produtos de alta performance. Proteção e brilho que fazem diferença.</p>
+      <div class="hero-buttons">
+        <button class="btn-primary" onclick="scrollToSection('servicos')">Ver Serviços</button>
+        <button class="btn-secondary" onclick="scrollToSection('contato')">Agendar Agora</button>
+      </div>
+      <div class="hero-stats">
+        <div><span class="stat-num">1+</span><span class="stat-label">Anos no mercado</span></div>
+        <div><span class="stat-num">500</span><span class="stat-label">Carros atendidos</span></div>
+        <div><span class="stat-num">98%</span><span class="stat-label">Satisfação</span></div>
+      </div>
+    </div>
+    <div class="hero-image">
+      <div class="hero-car-visual">
+        <svg viewBox="0 0 500 280" xmlns="http://www.w3.org/2000/svg">
+          <rect width="500" height="280" fill="#111"/>
+          <rect x="0" y="220" width="500" height="60" fill="#1a1a1a"/>
+          <rect x="80" y="242" width="80" height="6" rx="3" fill="#333"/>
+          <rect x="210" y="242" width="80" height="6" rx="3" fill="#333"/>
+          <rect x="340" y="242" width="80" height="6" rx="3" fill="#333"/>
+          <rect x="60" y="155" width="380" height="70" rx="8" fill="#222"/>
+          <path d="M130 155 L160 100 L340 100 L370 155Z" fill="#1e1e1e"/>
+          <path d="M172 154 L185 108 L248 108 L248 154Z" fill="#1a3a5c" opacity="0.8"/>
+          <path d="M256 154 L256 108 L318 108 L332 154Z" fill="#1a3a5c" opacity="0.8"/>
+          <rect x="62" y="175" width="40" height="24" rx="3" fill="#333"/>
+          <rect x="62" y="162" width="30" height="10" rx="2" fill="#0066ff" opacity="0.9"/>
+          <rect x="408" y="162" width="30" height="10" rx="2" fill="#0066ff" opacity="0.6"/>
+          <circle cx="150" cy="228" r="28" fill="#111" stroke="#333" stroke-width="2"/>
+          <circle cx="150" cy="228" r="16" fill="#222"/>
+          <circle cx="150" cy="228" r="6" fill="#0066ff"/>
+          <circle cx="350" cy="228" r="28" fill="#111" stroke="#333" stroke-width="2"/>
+          <circle cx="350" cy="228" r="16" fill="#222"/>
+          <circle cx="350" cy="228" r="6" fill="#0066ff"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="servicos">
+    <div class="section-label">O que oferecemos</div>
+    <h2 class="section-title">NOSSOS SERVIÇOS</h2>
+    <p class="section-sub">Clique em um serviço para conhecer todos os pacotes disponíveis e escolher o que mais se encaixa no seu carro.</p>
+    <div class="services-grid">
+
+      <div class="service-card" onclick="showServico('lavacao_individual')">
+        <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#0066ff" stroke-width="1.5"><path d="M12 3L4 9v12h16V9L12 3z"/><path d="M9 21V12h6v9"/></svg></div>
+        <h3>Lavação Individual</h3>
+        <p>Snow foam, limpeza com pincel, rodas, aspiração interna, painel, vidros, plásticos, pretinho nos pneus e tapetes NB. A partir de R$70.</p>
+        <div class="service-arrow">Ver pacotes <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 8h10M9 4l4 4-4 4"/></svg></div>
+      </div>
+
+      <div class="service-card" onclick="showServico('lavacao_premium')">
+        <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#0066ff" stroke-width="1.5"><path d="M12 2l3 7h7l-6 4 2 7-6-4-6 4 2-7-6-4h7z"/></svg></div>
+        <h3>Lavação Detalhada Premium</h3>
+        <p>Pré-lavagem, descontaminação, cera protetora, higienização completa de bancos, carpetes, teto, cintos e acabamento premium. A partir de R$520.</p>
+        <div class="service-arrow">Ver pacotes <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 8h10M9 4l4 4-4 4"/></svg></div>
+      </div>
+
+      <div class="service-card" onclick="showServico('chuva_acida')">
+        <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#0066ff" stroke-width="1.5"><path d="M12 2v6M8 6l4-4 4 4M5 18c0 2.2 1.8 4 4 4h6c2.2 0 4-1.8 4-4 0-3-7-11-7-11S5 15 5 18z"/></svg></div>
+        <h3>Remoção de Chuva Ácida</h3>
+        <p>Eliminamos manchas de chuva ácida e minerais dos vidros, restaurando transparência e visibilidade. Proteção hidrorrepelente inclusa.</p>
+        <div class="service-arrow">Ver pacotes <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 8h10M9 4l4 4-4 4"/></svg></div>
+      </div>
+
+      <div class="service-card" onclick="showServico('cliente_fiel')">
+        <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#0066ff" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg></div>
+        <h3>Pacote Cliente Fiel</h3>
+        <p>4 lavagens mensais com horário garantido e cera inclusa. Três opções de pacote para manter seu carro sempre impecável. A partir de R$260/mês.</p>
+        <div class="service-arrow">Ver pacotes <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 8h10M9 4l4 4-4 4"/></svg></div>
+      </div>
+
+      <div class="service-card" onclick="showServico('couro')">
+        <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#0066ff" stroke-width="1.5"><path d="M12 22C6.477 22 2 17.523 2 12S6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/><path d="M8 12s1.5 2 4 2 4-2 4-2M9 9h.01M15 9h.01"/></svg></div>
+        <h3>Higienização + Hidratação de Couro</h3>
+        <p>Recupera aparência, uniformiza cor, reduz marcas leves e devolve o brilho dos bancos de couro. Visual renovado e sensação de couro novo.</p>
+        <div class="service-arrow">Ver pacotes <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 8h10M9 4l4 4-4 4"/></svg></div>
+      </div>
+
+      <div class="service-card" onclick="showServico('limpeza_teto')">
+        <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#0066ff" stroke-width="1.5"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><path d="M9 22V12h6v10"/></svg></div>
+        <h3>Limpeza de Teto</h3>
+        <p>Elimina manchas e sujeiras do teto com produto específico para tecido, escovação suave e secagem assistida. Teto renovado e interior valorizado.</p>
+        <div class="service-arrow">Ver pacotes <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 8h10M9 4l4 4-4 4"/></svg></div>
+      </div>
+
+      <div class="service-card" onclick="showServico('polimentos')">
+        <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#0066ff" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M8 12s1 3 4 3 4-3 4-3"/><path d="M9 9l.01 0M15 9l.01 0"/><path d="M5 8c1-2 3-3 7-3s6 1 7 3"/></svg></div>
+        <h3>Polimentos</h3>
+        <p>Polimento comercial com proteção de 3 meses ou polimento técnico com coating em pasta. Brilho e profundidade para sua pintura.</p>
+        <div class="service-arrow">Ver pacotes <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 8h10M9 4l4 4-4 4"/></svg></div>
+      </div>
+
+      <div class="service-card" onclick="showServico('vitrificacao_plasticos_vidros')">
+        <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#0066ff" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M8 11l3 3 5-5"/></svg></div>
+        <h3>Vitrificação de Plásticos e Vidros</h3>
+        <p>Proteção duradoura que restaura plásticos e cria alta repelência à água nos vidros, melhorando a visibilidade e segurança.</p>
+        <div class="service-arrow">Ver pacotes <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 8h10M9 4l4 4-4 4"/></svg></div>
+      </div>
+
+    </div>
+  </section>
+
+  <div class="diferenciais">
+    <div style="padding: 0 0 3rem;">
+      <div class="section-label">Por que nos escolher</div>
+      <h2 class="section-title">NOSSOS DIFERENCIAIS</h2>
+    </div>
+    <div class="dif-grid">
+      <div class="dif-item"><div class="dif-num">100%</div><div class="dif-text">Produtos neutros e certificados, seguros para sua pintura</div></div>
+      <div class="dif-item"><div class="dif-num">30min</div><div class="dif-text">Tempo médio de atendimento para lavagens simples</div></div>
+      <div class="dif-item"><div class="dif-num">1ano</div><div class="dif-text">De experiência no mercado de estética automotiva</div></div>
+      <div class="dif-item"><div class="dif-num">5★</div><div class="dif-text">Avaliação média dos clientes no Google e redes sociais</div></div>
+    </div>
+  </div>
+
+  <section class="contato-section" id="contato">
+    <div class="contato-info">
+      <div class="section-label">Fale conosco</div>
+      <h2>AGENDE SEU HORÁRIO</h2>
+      <p>Entre em contato ou agende diretamente pelo formulário. Nossa equipe responde rapidamente para garantir o melhor atendimento.</p>
+      <div class="contato-items">
+        <div class="contato-item"><svg viewBox="0 0 24 24" fill="none" stroke="#0066ff" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 8.81a19.79 19.79 0 01-3.07-8.63A2 2 0 012 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>(48) 9964-9941</div>
+        <div class="contato-item"><svg viewBox="0 0 24 24" fill="none" stroke="#0066ff" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>ruanpablocavagnoli321@gmail.com</div>
+        <div class="contato-item"><svg viewBox="0 0 24 24" fill="none" stroke="#0066ff" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>Morro da Fumaça - SC</div>
+        <div class="contato-item"><svg viewBox="0 0 24 24" fill="none" stroke="#0066ff" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><polyline points="12,6 12,12 16,14"/></svg>Seg–Sáb: 8h às 18h</div>
+      </div>
+    </div>
+    <div class="form-card">
+      <h3>SOLICITAR AGENDAMENTO</h3>
+      <form action="https://formspree.io/f/maqaevvg" method="POST">
+        <div class="form-group"><label>Nome completo</label><input type="text" name="nome" placeholder="Seu nome" required></div>
+        <div class="form-group"><label>Telefone / WhatsApp</label><input type="tel" name="whatsapp" placeholder="(48) 9 ---- -----" required></div>
+        <div class="form-group">
+          <label>Serviço desejado</label>
+          <select name="servico" required>
+            <option value="">Selecione...</option>
+            <option value="Lavação Individual">Lavação Individual</option>
+            <option value="Lavação Detalhada Premium">Lavação Detalhada Premium</option>
+            <option value="Remoção de Chuva Ácida">Remoção de Chuva Ácida</option>
+            <option value="Pacote Cliente Fiel">Pacote Cliente Fiel</option>
+            <option value="Higienização de Couro">Higienização de Couro</option>
+            <option value="Limpeza de Teto">Limpeza de Teto</option>
+            <option value="Polimentos">Polimentos</option>
+            <option value="Vitrificação de Plásticos e Vidros">Vitrificação de Plásticos e Vidros</option>
+          </select>
+        </div>
+        <div class="form-group"><label>Observação (opcional)</label><textarea name="obs" placeholder="Descreva seu carro ou alguma necessidade específica..."></textarea></div>
+        <button type="submit" class="btn-primary" style="width:100%; margin-top:0.5rem;">Enviar Solicitação</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-logo">Lavação<span>Cavagnoli</span></div>
+    <p>© 2025 Lavação Cavagnoli — Todos os direitos reservados</p>
+  </footer>
+</div>
+
+<!-- ===== SERVIÇO PAGE ===== -->
+<div id="page-servico" class="page servico-page">
+  <div class="servico-hero">
+    <button class="back-btn" onclick="showPage('home')">
+      <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M13 8H3M7 4l-4 4 4 4"/></svg>
+      Voltar aos serviços
+    </button>
+    <div style="margin-top: 2rem;">
+      <div class="servico-hero-label" id="servico-label">Serviço</div>
+      <h1 id="servico-title">Título</h1>
+      <p id="servico-desc">Descrição do serviço.</p>
+    </div>
+  </div>
+  <div class="pacotes-section">
+    <div class="section-label">Escolha seu pacote</div>
+    <h2 class="section-title">PACOTES DISPONÍVEIS</h2>
+    <div class="pacotes-grid" id="pacotes-grid"></div>
+  </div>
+  <footer>
+    <div class="footer-logo">Lavação<span>Cavagnoli</span></div>
+    <p>© 2025 Lavação Cavagnoli — Todos os direitos reservados</p>
+  </footer>
+</div>
+
+<div class="wpp-float" onclick="window.open('https://wa.me/554899649941','_blank')" title="Falar no WhatsApp">
+  <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
